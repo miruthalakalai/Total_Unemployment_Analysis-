@@ -54,6 +54,9 @@ Combines the aggregated unemployment measures for men and women to calculate tot
 - Using calculated fields.
 - Understanding unemployment patterns through Tableau.
 
+### Tableau Workbook
+- Tableau Public Workbook: https://public.tableau.com/app/profile/miruthala.m.k/viz/TABLEAUPRACTICESET1-MiruthalaMK/TotalUnemploymentQuarter-wise 
+
 ### 📁 Project Files
 - Tableau packaged workbook (`.twbx`)
 - Project documentation (`.docx`)
